@@ -1967,6 +1967,8 @@ Networking works by piggybacks on a number of different protocols on top of each
 
 [GNU Octave](https://www.gnu.org/software/octave/) is a high-level interpreted language, primarily intended for numerical computations. It provides capabilities for the numerical solution of linear and nonlinear problems, and for performing other numerical experiments. It also provides extensive graphics capabilities for data visualization and manipulation.
 
+[RunMat](https://github.com/runmat-org/runmat) - MATLAB-syntax runtime with automatic CPU/GPU execution and fused array math kernels.
+
 # OpenCL Development
 [Back to the Top](https://github.com/mikeroyal/Parallel-Computing-Guide#table-of-contents)
 
